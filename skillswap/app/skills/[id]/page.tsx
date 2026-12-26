@@ -9,6 +9,14 @@ type SkillDetailsProps = {
     }>;
 };
 
+export function generateStaticParams() {
+     return skills.map((skill) => {
+        return {
+            id: String(skill.id)
+        };
+    });
+}
+
 export default async function SkillDetailsPage({
     params
 }: SkillDetailsProps) {
