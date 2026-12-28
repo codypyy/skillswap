@@ -10,3 +10,16 @@ export type Skill = {
     level: SkillLevel;
     isActive: boolean;
 };
+
+export type CreateSkillInput = {
+    title: string;
+    description: string;
+    level: SkillLevel;
+    isActive: boolean;
+};
+
+export type SkillFormErrors = {
+    title?: string;
+    description?: string;
+    level?: string;
+};
